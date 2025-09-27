@@ -1,0 +1,138 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap'); /* Импорт Inter по гайду */
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif; 
+  background-color: hsl(0, 0%, 8%); 
+  font-size: 14px; 
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  padding: 0;        
+  margin: 0;         
+  list-style: none;  
+}
+
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: hsl(0, 0%, 8%); 
+}
+
+.profile__container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.profile__card {
+  padding: 32px 20px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: hsl(0, 0%, 12%); 
+  border-radius: 15px; 
+  max-width: 350px;
+  width: 100%;
+}
+
+.profile__img {
+  border-radius: 50%;
+  margin-bottom: 24px;
+  width: 88px;
+  height: 88px;
+}
+
+.profile__title {
+  color: hsl(0, 0%, 100%); 
+  font-weight: 700;
+  font-size: 18px; 
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.profile__location {
+  color: hsl(75, 94%, 57%); 
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.profile__text {
+  color: hsl(0, 0%, 85%); 
+  font-size: 14px; 
+  font-weight: 400; 
+  margin-bottom: 32px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.profile__list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  
+}
+
+.profile__list-item {
+  width: 100%;  
+  display: flex;
+  justify-content: center;  
+}
+
+
+
+.profile__link {
+  display: block;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(0, 0%, 20%);
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+  width: 282px;
+
+}
+
+.profile__link:hover, .profile__link:focus {
+  color: hsl(0, 0%, 8%); 
+  background-color: hsl(75, 94%, 57%); 
+  border-color: hsl(75, 94%, 57%);
+}
+
+.attribution {
+  margin-top: 30px;
+  font-size: 11px;
+  color: hsl(0, 0%, 50%);
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(75, 94%, 57%);
+}
+
+@media (max-width: 375px) {
+  .profile__card {
+    padding: 20px 15px;
+    max-width: 90%; 
+  }
+  
+.profile__link {
+  width: calc(100vw - 30px); 
+  max-width: 282px;
+}
+}
